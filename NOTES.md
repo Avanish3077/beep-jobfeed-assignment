@@ -1,10 +1,10 @@
 # Implementation Notes
-- Fixed case-sensitive city alias lookup by normalizing dictionary keys at lookup.
-- Fixed experience parsing to return the minimum number of years.
-- Fixed duplicate detection using normalized company, title and city values.
-- Added case-insensitive search, city filtering and newest-first sorting.
-- Implemented FastAPI endpoints for jobs and available cities.
-- Built an optional mobile-first React interface with live filtering.
-- All 10 Python tests passed; original tests remain unchanged.
-- Resolved Node.js compatibility and dependency installation issues; frontend build and lint passed.
-- Used ChatGPT for debugging, implementation and testing guidance; hidden tests remain unverified.
+- Fixed city normalization, minimum experience parsing and duplicate detection.
+- Implemented case-insensitive search, city filtering and newest-first sorting.
+- Built REST API endpoints using FastAPI.
+- Added an optional responsive React frontend with live filtering.
+- Preserved original tests and added seven tests; all 10 passed locally.
+- Resolved Node.js compatibility and PowerShell execution issues.
+- Fixed incorrect Vercel deployment configuration and production CORS.
+- Deployed backend on Render and frontend on Vercel; live job loading verified.
+- Used ChatGPT for implementation and debugging; hidden tests remain unverified.

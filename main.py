@@ -16,7 +16,6 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "https://beep-jobfeed-assignment1.vercel.app",
         "https://beep-jobfeed-ui.vercel.app"
     ],
     allow_methods=["GET"],
